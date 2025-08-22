@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Alice Johnson",
+    "email": "alice.johnson@techcorp.com",
+    "company": "TechCorp Solutions",
+    "role": "Chief Technology Officer",
+    "industry": "Technology"
+  },
+  {
+    "name": "Bob Smith",
+    "email": "bob.smith@innovate.com",
+    "company": "Innovate Industries",
+    "role": "VP of Engineering",
+    "industry": "Manufacturing"
+  },
+  {
+    "name": "Carol Davis",
+    "email": "carol.davis@startup.io",
+    "company": "StartupIO",
+    "role": "Founder & CEO",
+    "industry": "Software"
+  },
+  {
+    "name": "David Wilson",
+    "email": "david.wilson@finance.com",
+    "company": "Finance Plus",
+    "role": "Chief Financial Officer",
+    "industry": "Finance"
+  }
+]

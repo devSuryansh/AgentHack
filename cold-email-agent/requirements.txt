@@ -1,0 +1,24 @@
+# Core AI and API dependencies
+# portia-ai  # Note: Install separately or from source when available
+openai
+requests
+
+# Email functionality
+# Note: smtplib is part of Python standard library
+
+# Environment configuration
+python-dotenv
+
+# Database (sqlite3 is part of Python standard library)
+# Additional database utilities if needed
+sqlalchemy
+
+# Additional useful packages for email processing
+email-validator
+Jinja2
+
+# Development and testing
+pytest
+pytest-cov
+black
+flake8
